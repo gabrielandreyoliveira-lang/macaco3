@@ -1,0 +1,1 @@
+print("I Competição de Programação da Start")
